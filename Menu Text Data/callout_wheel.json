@@ -33,10 +33,10 @@
 	},
 	"help_strings": {
 		"hungry": "Hambriento",
-		"very_hungry": "Muy Habmbiernto",
+		"very_hungry": "Muy Hambriento",
 		"starving": "Famélico",
 		"hungry_blood": "Hambriento",
-		"very_hungry_blood": "Muy Habmbiernto",
+		"very_hungry_blood": "Muy Hambriento",
 		"starving_blood": "Famélico",
 		"healing": "Necesita Curación",
 		"healing_urgent": "Curación Urgente",
@@ -196,14 +196,6 @@
 			"2": "btn_playerRed_down.png",
 			"3": "btn_playerPink_down.png",
 			"4": "btn_playerWhite_down.png"
-		},
-		"tag_bad-NPC": {
-			"default": "tag_bad-NPC.png",
-			"0": "tagGold_bad-NPC.png",
-			"1": "tagGreen_bad-NPC.png",
-			"2": "tagRed_bad-NPC.png",
-			"3": "tagPink_bad-NPC.png",
-			"4": "tagWhite_bad-NPC.png"
 		},
 		"tag_bad-item": {
 			"default": "tag_bad-item.png",
@@ -559,7 +551,7 @@
 				"text": "Gesticula hacia esta ubicación",
 				"word_highlights" : [],
 				"msg_emote": "%s hace gestos hacia un punto allí.",
-				"msg_emote_you": "Tu gesticulas hacia un lugar allá.",
+				"msg_emote_you": "Tú gesticulas hacia un punto por allá.",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_spot"
 			},
@@ -567,7 +559,7 @@
 			{
 				"text": "Hay un %s aquí.",
 				"word_highlights" : [2],
-				"msg_says": "%s\"Hay un %s aqui.\"",
+				"msg_says": "%s\"Hay un %s aquí.\"",
 				"world_icon": "tag_spot-item",
 				"world_icon_small": "mini_item"
 			},
@@ -575,7 +567,7 @@
 			{
 				"text": "Hay un %s aquí .",
 				"word_highlights" : [2],
-				"msg_says": "%s\"Hay un %s aquí .\"",
+				"msg_says": "%s\"Hay un %s aquí.\"",
 				"world_icon": "tag_spot-item",
 				"world_icon_small": "mini_item"
 			},
@@ -597,7 +589,7 @@
 			},
 			"npc_an" : 
 			{
-				"text": "Hay un %s aquí .",
+				"text": "Hay un %s aquí.",
 				"word_highlights" : [2],
 				"msg_says": "%s\"Hay un/a %s aquí\"",
 				"world_icon": "tag_spot",
@@ -621,17 +613,17 @@
 			},
 			"npc_ally" : 
 			{
-				"text": "Nuestro aliado %s está aquí .",
+				"text": "Nuestro aliado %s está aquí.",
 				"word_highlights" : [2],
-				"msg_says": "%s\"Nuestro aliado %s está aquí .\"",
+				"msg_says": "%s\"Nuestro aliado %s está aquí.\"",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_heal"
 			},
 			"player_look" : 
 			{
-				"text": "Nuestro aliado %s está aquí .",
+				"text": "Nuestro aliado %s está aquí.",
 				"word_highlights" : [2],
-				"msg_says": "%s\"Nuestro aliado %s está aquí .\"",
+				"msg_says": "%s\"Nuestro aliado %s está aquí.\"",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_heal"
 			},
@@ -647,13 +639,13 @@
 			{
 				"text": "Indica al interruptor activo.",
 				"word_highlights" : [3, 4],
-				"msg_says": "%s\"Ese intrruptor ya ha sido activado.\"",
+				"msg_says": "%s\"Ese interruptor ya ha sido activado.\"",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_spot"
 			},
 			"switch_off" : 
 			{
-				"text": "Indica al interrputor inactivo.",
+				"text": "Indica al interruptor inactivo.",
 				"word_highlights" : [3, 4],
 				"msg_says": "%s\"Ese interruptor no ha sido activado.\"",
 				"world_icon": "tag_spot",
@@ -671,8 +663,8 @@
 			{
 				"text": "Señala a la enorme roca.",
 				"word_highlights" : [3],
-				"msg_emote": "%s Gesticula hacia la enorme roca.",
-				"msg_emote_you": "Gesticulas hacia la enorme roca.",
+				"msg_emote": "%s señala hacia la enorme roca.",
+				"msg_emote_you": "Señalas hacia la enorme roca.",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_spot"
 			},
@@ -721,8 +713,8 @@
 			{
 				"text": "Señala la entrada secreta.",
 				"word_highlights" : [3, 4, 5],
-				"msg_emote": "%s señala la salida secreta.",
-				"msg_emote_you": "Señalas la salida secreta",
+				"msg_emote": "%s señala la entrada secreta.",
+				"msg_emote_you": "Señalas la entrada secreta",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_spot"
 			},
@@ -773,7 +765,7 @@
 			{
 				"text": "Señala el camino hacia abajo.",
 				"word_highlights" : [3, 4],
-				"msg_says": "%s\"Esta escalera nos conducirá hacia abajo.\"",
+				"msg_says": "%s\"Esta escalera conduce hacia abajo.\"",
 				"world_icon": "tag_spot",
 				"world_icon_small": "mini_spot"
 			},
@@ -806,7 +798,7 @@
 				"text": "¡Saluda a %s!",
 				"word_highlights" : [2],
 				"msg_emote": "¡%s saluda a %s!",
-				"msg_emote_you": "Tu saludas a %s!",
+				"msg_emote_you": "Saludas a %s!",
 				"msg_emote_to_you": "¡%s te saluda!",
 				"world_icon": "tag_self_player-wave",
 				"world_icon_small": "mini_spot"
@@ -887,7 +879,7 @@
 				"text": "¡Pide ayuda!",
 				"word_highlights" : [],
 				"msg_emote": "¡%s pide ayuda!",
-				"msg_emote_you": "Tus pides ayuda",
+				"msg_emote_you": "Pides ayuda",
 				"world_icon": "tag_help",
 				"world_icon_small": "mini_help"
 			},
@@ -896,7 +888,7 @@
 				"text": "¡Pide ayuda! (%s)",
 				"word_highlights" : [],
 				"msg_emote": "¡%s pide ayuda!\n(%s)",
-				"msg_emote_you": "Tu pides ayuda\n(%s)",
+				"msg_emote_you": "Pides ayuda\n(%s)",
 				"world_icon": "tag_help",
 				"world_icon_small": "mini_help"
 			},
@@ -1392,9 +1384,9 @@
 			},
 			"generic_interactable" : 
 			{
-				"text": "Ya es posible interactuar con %s .",
+				"text": "Ya es posible interactuar con %s.",
 				"word_highlights" : [1],
-				"msg_says": "%s\"Ya es posible interactuar con %s .\"",
+				"msg_says": "%s\"Ya es posible interactuar con %s.\"",
 				"world_icon": "tag_good-interact",
 				"world_icon_small": "mini_spot"
 			},
@@ -1628,7 +1620,7 @@
 			{
 				"text": "Esa %s pudo haber sido letal.",
 				"word_highlights" : [1],
-				"msg_says": "%s\"That %s could be trouble.\"",
+				"msg_says": "%s\"Esa %s pudo haber sido letal.\"",
 				"world_icon": "tag_bad-trap",
 				"world_icon_small": "mini_danger"
 			},
@@ -1652,13 +1644,13 @@
 			{
 				"text": "No me he preparado para usar la salida.",
 				"word_highlights" : [6],
-				"msg_says": "%s\"Aún no me he preparado para usar la salida.\"",
+				"msg_says": "%s\"Aún no me he preparado salir.\"",
 				"world_icon": "tag_bad-interact",
 				"world_icon_small": "mini_no"
 			},
 			"secret_exit" : 
 			{
-				"text": "No me he prepaarado para salir del piso secreto.",
+				"text": "No me he preparado para salir del piso secreto.",
 				"word_highlights" : [6, 7],
 				"msg_says": "%s\"Aún no me he preparado para salir de este lugar.\"",
 				"world_icon": "tag_bad-interact",
@@ -1682,17 +1674,17 @@
 			},
 			"fountain" : 
 			{
-				"text": "Esta fuente no es buena para mi.",
+				"text": "Esta fuente no es buena para mí.",
 				"word_highlights" : [1],
-				"msg_says": "%s\"Esta fuente no es buena para mi.\"",
+				"msg_says": "%s\"Esta fuente no es buena para mí.\"",
 				"world_icon": "tag_bad-interact",
 				"world_icon_small": "mini_no"
 			},
 			"sink" : 
 			{
-				"text": "Este fregadero no es bueno para mi.",
+				"text": "Este fregadero no es bueno para mí.",
 				"word_highlights" : [1],
-				"msg_says": "%s\"Este fregadero no es bueno para mi.\"",
+				"msg_says": "%s\"Este fregadero no es bueno para mí.\"",
 				"world_icon": "tag_bad-interact",
 				"world_icon_small": "mini_no"
 			},
@@ -1714,7 +1706,7 @@
 			},
 			"teleporter_down" : 
 			{
-				"text": "Aún no me he preparado para desscender.",
+				"text": "Aún no me he preparado para descender.",
 				"word_highlights" : [],
 				"msg_says": "%s\"Aún no me he preparado para descender.\"",
 				"world_icon": "tag_bad-interact",
